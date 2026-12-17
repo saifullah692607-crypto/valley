@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saifullah - Moon Walker</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .perspective {
+            perspective: 1000px
+        }
+
+        .card3d {
+            transform-style: preserve-3d;
+            transition: transform .2s
+        }
+
+        .float {
+            animation: float 4s ease-in-out infinite
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0)
+            }
+
+            50% {
+                transform: translateY(-12px)
+            }
+        }
+
+        .shine {
+            background: linear-gradient(110deg, #fff 30%, #60a5fa 50%, #a855f7 70%);
+            -webkit-background-clip: text;
+            color: transparent
+        }
+    </style>
+</head>
+
+<body class="bg-[#050816] text-white overflow-x-hidden">
+
+    <div class="fixed inset-0 -z-10">
+        <div class="absolute -top-24 -left-24 w-72 h-72 sm:w-96 sm:h-96 bg-blue-600/30 rounded-full blur-[100px]"></div>
+        <div class="absolute -bottom-24 -right-24 w-72 h-72 sm:w-96 sm:h-96 bg-purple-600/30 rounded-full blur-[100px]">
+        </div>
+    </div>
+
+    <!-- NAVBAR RESPONSIVE -->
+    <nav class="sticky top-3 z-50 max-w-6xl mx-auto px-3 sm:px-4">
+        <div class="bg-white/10 backdrop-blur-xl border border-white/20 rounded-2xl px-4 py-3 shadow-2xl">
+            <div class="flex justify-between items-center">
+                <h1 class="font-extrabold text-sm sm:text-lg">SAIFULLAH <span class="text-blue-400">• MOON WALKER</span>
+                </h1>
+                <div class="hidden md:flex gap-6 text-sm text-slate-300">
+                    <a href="#about">About</a><a href="#projects">Projects</a><a href="#tourism">Tourism</a><a
+                        href="#contact">Contact</a>
+                </div>
+                <div class="flex gap-2">
+                    <a href="https://wa.me/923XXXXXXXXX"
+                        class="bg-gradient-to-r from-green-400 to-emerald-600 text-black font-bold px-3 py-2 rounded-xl text-sm">Hire
+                        Me</a>
+                    <button onclick="document.getElementById('menu').classList.toggle('hidden')"
+                        class="md:hidden bg-white/10 border border-white/20 w-10 h-10 rounded-xl text-xl">☰</button>
+                </div>
+            </div>
+            <div id="menu" class="hidden md:hidden mt-3 space-y-1 text-sm">
+                <a href="#about" class="block bg-white/10 rounded-xl px-4 py-3">🏠 About</a>
+                <a href="#projects" class="block bg-white/10 rounded-xl px-4 py-3">💼 Projects</a>
+                <a href="#tourism" class="block bg-white/10 rounded-xl px-4 py-3">🏔️ Tourism</a>
+                <a href="#contact" class="block bg-white/10 rounded-xl px-4 py-3">📞 Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO RESPONSIVE -->
+    <section id="about"
+        class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 lg:py-20 grid lg:grid-cols-2 gap-10 items-center">
+        <div class="text-center lg:text-left">
+            <span class="bg-white/10 border border-white/20 px-4 py-1.5 rounded-full text-xs">● Available - Barikot,
+                Swat</span>
+            <h2 class="text-4xl sm:text-6xl lg:text-7xl font-black leading-tight mt-5">Hi, I'm<br><span
+                    class="shine">Saifullah</span><br>3D Developer</h2>
+            <p class="text-slate-400 mt-4 max-w-md mx-auto lg:mx-0 text-sm sm:text-base">Professional website banata
+                hoon Tourism, Shop aur Business ke liye. Mobile, Tablet, Laptop sab par chalegi.</p>
+            <div class="flex flex-col sm:flex-row gap-3 mt-6 justify-center lg:justify-start">
+                <a href="#tourism"
+                    class="bg-gradient-to-r from-blue-500 to-purple-600 px-6 py-3.5 rounded-xl font-bold">View My Work
+                    →</a>
+                <a href="#contact" class="bg-white/10 border border-white/20 px-6 py-3.5 rounded-xl font-bold">Contact
+                    Me</a>
+            </div>
+            <div class="flex gap-6 mt-8 justify-center lg:justify-start">
+                <div>
+                    <p class="text-2xl font-black">50+</p>
+                    <p class="text-xs text-slate-500">Repairs</p>
+                </div>
+                <div>
+                    <p class="text-2xl font-black">10+</p>
+                    <p class="text-xs text-slate-500">Websites</p>
+                </div>
+                <div>
+                    <p class="text-2xl font-black text-green-400">5.0 ⭐</p>
+                    <p class="text-xs text-slate-500">Rating</p>
+                </div>
+            </div>
+        </div>
+        <div class="perspective px-2">
+            <div
+                class="card3d float relative bg-white/10 backdrop-blur-xl border border-white/20 rounded-[2rem] p-3 sm:p-4 shadow-2xl">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800"
+                    class="w-full h-64 sm:h-80 object-cover rounded-[1.5rem]">
+                <div class="absolute bottom-6 left-5 bg-slate-900/90 border border-white/20 rounded-2xl px-4 py-3">
+                    <p class="text-xs text-slate-400">Swat Tourism</p>
+                    <p class="font-bold text-sm sm:text-base">Kalam <span class="text-green-400">Rs. 5,000/night</span>
+                    </p>
+                </div>
+                <div
+                    class="absolute -top-3 right-4 bg-gradient-to-r from-yellow-400 to-orange-500 text-black text-xs font-black px-3 py-2 rounded-full rotate-6">
+                    PRO 🔥</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS: Mobile 1, Tablet 2, Laptop 3 -->
+    <section id="projects" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+        <h2 class="text-3xl sm:text-5xl font-black text-center">My <span class="shine">3D Projects</span></h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-10 perspective">
+            <div class="card3d bg-white/10 border border-white/20 rounded-3xl overflow-hidden"><img
+                    src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600"
+                    class="h-44 w-full object-cover">
+                <div class="p-5">
+                    <h3 class="font-bold text-lg">Mahodand Lake Website</h3>
+                    <p class="text-slate-400 text-sm mt-1">Booking + WhatsApp button</p><button
+                        class="w-full mt-4 bg-white text-black py-2.5 rounded-xl font-bold">Live Demo →</button>
+                </div>
+            </div>
+            <div class="card3d bg-gradient-to-b from-blue-600 to-purple-700 rounded-3xl overflow-hidden"><img
+                    src="https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?w=600"
+                    class="h-44 w-full object-cover">
+                <div class="p-5">
+                    <h3 class="font-bold text-lg">Computer Shop - Barikot</h3>
+                    <p class="text-blue-100 text-sm mt-1">Repair price list + order</p><button
+                        class="w-full mt-4 bg-black py-2.5 rounded-xl font-bold">Live Demo →</button>
+                </div>
+            </div>
+            <div
+                class="card3d bg-white/10 border border-white/20 rounded-3xl overflow-hidden sm:col-span-2 lg:col-span-1">
+                <img src="https://images.unsplash.com/photo-1551524559-8af4e6624178?w=600"
+                    class="h-44 w-full object-cover">
+                <div class="p-5">
+                    <h3 class="font-bold text-lg">Moon Walker Portfolio</h3>
+                    <p class="text-slate-400 text-sm mt-1">3D glass design</p><button
+                        class="w-full mt-4 bg-white text-black py-2.5 rounded-xl font-bold">Live Demo →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOURISM GRAND CARDS RESPONSIVE -->
+    <section id="tourism" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+        <div class="text-center">
+            <span id="seasonBadge"
+                class="bg-green-500/20 text-green-300 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold"></span>
+            <h2 class="text-3xl sm:text-5xl font-black mt-4">Explore Swat <span id="autoYearTitle"
+                    class="text-green-400"></span></h2>
+            <p id="seasonText" class="text-slate-400 mt-2 text-sm sm:text-base"></p>
+        </div>
+        <div id="tourCards" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-10 perspective"></div>
+    </section>
+
+    <section id="contact" class="max-w-4xl mx-auto px-4 sm:px-6 py-12 text-center">
+        <div class="bg-white/10 border border-white/20 rounded-[2rem] p-6 sm:p-10">
+            <h2 class="text-3xl sm:text-4xl font-black">Let's Build <span class="shine">Amazing</span></h2>
+            <p class="text-slate-400 mt-3 text-sm">Ek message karo, 1 ghante me jawab milega.</p>
+            <a href="https://wa.me/923XXXXXXXXX"
+                class="inline-block w-full sm:w-auto mt-6 bg-gradient-to-r from-green-400 to-emerald-600 text-black font-black px-8 py-4 rounded-2xl">WhatsApp
+                Karo →</a>
+        </div>
+        <p class="text-slate-600 text-sm mt-8">© <span id="year"></span> Saifullah - Moon Walker - Barikot</p>
+    </section>
+
+    <script>
+        const year = new Date().getFullYear(), month = new Date().getMonth() + 1;
+        document.getElementById('year').innerText = year;
+        document.getElementById('autoYearTitle').innerText = year;
+        let s, m;
+        if (month >= 12 || month <= 2) { s = "❄️ Winter - Snow Time"; m = "Malam Jabba me barf hai, skiing best hai!" }
+        else if (month <= 5) { s = "🌸 Spring - Phool Time"; m = "Swat me phool khile hain!" }
+        else if (month <= 8) { s = "☀️ Summer - Thanda Swat"; m = "Kalam aur Mahodand thanda hai, abhi aao!" }
+        else { s = "🍂 Autumn - Golden Time"; m = "Photo ke liye best time hai!" }
+        document.getElementById('seasonBadge').innerText = s + " - " + year;
+        document.getElementById('seasonText').innerText = m;
+
+        const places = [
+            { name: "Kalam Valley", img: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=700", price: 5000, rating: "4.9", reviews: 320, distance: "Barikot se 99 km - 4 Ghante", weather: "18°C Thanda", best: "June - August", hotel: "Family Hotel + Nashta", food: "Trout Fish", act: ["🏞️ River", "🚙 Jeep", "🍽️ Khana"], badge: "⭐ Most Famous", bestM: [6, 7, 8, 9] },
+            { name: "Mahodand Lake", img: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=700", price: 7000, rating: "4.8", reviews: 215, distance: "Kalam se 35 km - Jeep", weather: "15°C Bohat Thanda", best: "July - September", hotel: "Lake Camp", food: "Fresh Trout", act: ["🚣 Boating", "🎣 Fishing", "🏕️ Camping"], badge: "🏔️ Best View", bestM: [6, 7, 8] },
+            { name: "Malam Jabba", img: "https://images.unsplash.com/photo-1551524559-8af4e6624178?w=700", price: 6500, rating: "4.7", reviews: 410, distance: "Barikot se 45 km - 1.5 Ghante", weather: "-2°C Barf", best: "Dec - Feb", hotel: "PC Hotel Paas", food: "Garam Chai", act: ["⛷️ Skiing", "🚡 Chair Lift", "❄️ Snow"], badge: "❄️ Snow Point", bestM: [12, 1, 2] }
+        ];
+        places.sort((a, b) => (b.bestM.includes(month) ? 1 : 0) - (a.bestM.includes(month) ? 1 : 0));
+        document.getElementById('tourCards').innerHTML = places.map((p, i) => `
+<div class="card3d bg-white/10 border ${i == 0 ? 'border-green-400 shadow-2xl shadow-green-500/30' : 'border-white/20'} rounded-3xl overflow-hidden">
+<div class="relative"><img src="${p.img}" class="w-full h-52 object-cover">
+<span class="absolute top-3 left-3 bg-black/70 px-3 py-1 rounded-full text-xs font-bold">${p.badge}</span>
+${i == 0 ? '<span class="absolute top-3 right-3 bg-green-500 text-black px-3 py-1 rounded-full text-xs font-black animate-pulse">🔥 ABHI BEST</span>' : ''}
+<span class="absolute bottom-3 left-3 bg-black/70 px-3 py-1 rounded-full text-xs">⭐ ${p.rating} (${p.reviews})</span></div>
+<div class="p-5"><h3 class="text-xl sm:text-2xl font-black">${p.name}</h3>
+<div class="space-y-2 text-sm mt-3 text-slate-300"><p>📍 ${p.distance}</p><p>🌡️ ${p.weather}</p><p>📅 Best: ${p.best} ${year}</p><p>🏨 ${p.hotel}</p><p>🍽️ ${p.food}</p></div>
+<div class="flex flex-wrap gap-2 mt-3">${p.act.map(a => `<span class="bg-white/10 px-2 py-1 rounded-full text-xs">${a}</span>`).join('')}</div>
+<div class="flex justify-between items-end mt-4 pt-4 border-t border-white/10"><div><p class="text-xs line-through text-slate-500">Rs. ${(p.price + 2000).toLocaleString()}</p><p class="text-xl font-black text-green-400">Rs. ${p.price.toLocaleString()}<span class="text-xs text-slate-400">/night</span></p></div><span class="text-xs bg-green-500/20 text-green-300 px-2 py-1 rounded-full">✓ Free Cancel</span></div>
+<a href="https://wa.me/923XXXXXXXXX?text=Mujhe ${p.name} book karna hai" class="block text-center mt-4 bg-gradient-to-r from-green-400 to-emerald-600 text-black font-black py-3 rounded-xl">WhatsApp Book Karo →</a>
+</div></div>`).join('');
+
+        document.querySelectorAll('.card3d').forEach(c => {
+            c.addEventListener('mousemove', e => { const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; c.style.transform = `rotateY(${x * 12}deg) rotateX(${-y * 12}deg) scale(1.02)` });
+            c.addEventListener('mouseleave', () => c.style.transform = '');
+        });
+    </script>
+</body>
+
+</html>
